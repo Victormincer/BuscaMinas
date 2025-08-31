@@ -939,12 +939,12 @@ MonoBehaviour:
   m_Color: {r: 0.627451, g: 0.627451, b: 0.627451, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
+  m_Maskable: 0
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
   m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 2
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -952,7 +952,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 10
+  m_PixelsPerUnitMultiplier: 1
 --- !u!222 &602115059
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1495,6 +1495,7 @@ GameObject:
   - component: {fileID: 1278569889}
   - component: {fileID: 1278569891}
   - component: {fileID: 1278569890}
+  - component: {fileID: 1278569892}
   m_Layer: 5
   m_Name: Board
   m_TagString: Untagged
@@ -1559,6 +1560,93 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1278569888}
   m_CullTransparentMesh: 1
+--- !u!114 &1278569892
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1278569888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GridLayoutGroup
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 0
+  m_StartCorner: 0
+  m_StartAxis: 0
+  m_CellSize: {x: 43, y: 43}
+  m_Spacing: {x: 0, y: 0}
+  m_Constraint: 0
+  m_ConstraintCount: 2
+--- !u!1 &1318097730
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1318097732}
+  - component: {fileID: 1318097731}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1318097731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1318097730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f30bf00df13bc2448d941708bac7605, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  width: 9
+  height: 9
+  mineCount: 10
+  boardParent: {fileID: 1278569889}
+  grid: {fileID: 1278569892}
+  cellPrefab: {fileID: 3587604707081546149, guid: 1de5ada3db5916944b24f172c7f9a15d, type: 3}
+  minesCounterText: {fileID: 1975175490}
+  timerText: {fileID: 754664038}
+  titleText: {fileID: 1951190767}
+  resetButton: {fileID: 1123207782}
+  difficultyDropdown: {fileID: 1735791065}
+  statusText: {fileID: 1951190767}
+  colors:
+    unrevealedColor: {r: 0.69, g: 0.69, b: 0.69, a: 1}
+    revealedColor: {r: 0.88, g: 0.88, b: 0.88, a: 1}
+    flaggedColor: {r: 1, g: 0.92, b: 0.5, a: 1}
+    mineTextColor: {r: 0, g: 0, b: 0, a: 1}
+    flagTextColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+    wrongFlagTextColor: {r: 0.6, g: 0, b: 0, a: 1}
+--- !u!4 &1318097732
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1318097730}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 456.58792, y: 164.40999, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1433841309
 GameObject:
   m_ObjectHideFlags: 0
@@ -2766,3 +2854,4 @@ SceneRoots:
   m_Roots:
   - {fileID: 48855960}
   - {fileID: 1502553625}
+  - {fileID: 1318097732}
