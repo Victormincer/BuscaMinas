@@ -17,7 +17,7 @@ BuscaMinas es una implementación del conocido juego Buscaminas, donde el objeti
 
 ## Capturas de pantalla
 
-*(Aquí puedes incluir imágenes del juego)*
+
 
 ## Instalación y ejecución
 
